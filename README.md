@@ -12,7 +12,7 @@ Berikut beberapa tampilan dari aplikasi Taskly:
 
 **Tugas Saya**
 
-![Tampilan Tugas Saya Taskly](screenshots/tugas saya_taskly.png)
+![Tampilan Tugas Saya Taskly](screenshots/tugas_saya_taskly.png)
 
 **Kalender**
 
